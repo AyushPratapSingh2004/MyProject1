@@ -1,0 +1,40 @@
+*{
+    background-color: rgb(198, 234, 179);
+}
+
+.AddBtn{
+
+    background-color: rgb(125, 228, 149);
+
+    width: 60px;
+
+    border-radius: 10px;
+
+    box-shadow: 2px 2px 2px gray;
+}
+
+.delete{
+   
+
+  background-color: red;
+  height: 20px;
+  width: 35px;
+  margin-left: 10px;
+
+  border-radius: 10px;
+
+   box-shadow: 2px 2px 2px gray;
+
+}
+
+input{
+      
+    border-radius: 10px;
+     margin-bottom: 20px;
+     margin-top: 5px;
+
+     box-shadow: 3px 3px 3px gray;
+
+    border-color:rgb(125, 228, 149);
+}
+
